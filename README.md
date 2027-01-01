@@ -39,3 +39,9 @@ Tune `WALL_THRESHOLD`, `TURN_90_MS` and `CELL_STEP_MS` on your robot.
 
 ## Lessons
 Most of the parts were new to us. We learned about maze-solving algorithms and worked through many software and hardware problems.
+
+## Competition coverage
+
+![Al-Mamlaka TV coverage of the maze solver competition](maze-competition-tv.jpg)
+
+*Al-Mamlaka TV coverage of the second edition of the maze solver robot competition.*
