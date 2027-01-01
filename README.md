@@ -29,8 +29,13 @@ flowchart TD
 | Motor B (ENB, IN3, IN4) | 6, 7, 8 |
 | IR (IR_5, IR_3, IR_0, IR_2, IR_4) | A0 to A4 |
 
-## Code status
-`mazerobot1/mazerobot1.ino` is an early, **incomplete** snapshot. It does not include `decideMove()`, `initMaze()` or the IMU and encoder code, so it does not compile as is.
+## Code
+| Path | What it is |
+|---|---|
+| `maze-solver/` | Complete right-hand-rule sketch, **rewritten afterwards as a reference**. Not the competition code, and not yet tested on the robot. No IMU or encoder support |
+| `mazerobot1/` | Early, incomplete snapshot of the original code (does not compile as is) |
+
+Tune `WALL_THRESHOLD`, `TURN_90_MS` and `CELL_STEP_MS` on your robot.
 
 ## Lessons
 Most of the parts were new to us. We learned about maze-solving algorithms and worked through many software and hardware problems.
