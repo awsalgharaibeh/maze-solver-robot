@@ -42,6 +42,26 @@ Most of the parts were new to us. We learned about maze-solving algorithms and w
 
 ## Competition coverage
 
-![Al-Mamlaka TV coverage of the maze solver competition](maze-competition-tv.jpg)
+![Al-Mamlaka TV coverage of the maze solver competition](images/maze-competition-tv.jpg)
 
 *Al-Mamlaka TV coverage of the second edition of the maze solver robot competition.*
+
+## Wiring used by the reference sketch
+```mermaid
+flowchart LR
+  S["IR sensors<br>A0 to A4"] --> C[Arduino]
+  C -- "ENA 5, IN1 4, IN2 3" --> L[Left motor]
+  C -- "ENB 6, IN3 7, IN4 8" --> R[Right motor]
+```
+
+## Upload and tune
+1. Open `maze-solver/maze-solver.ino` in the Arduino IDE, select your board and upload.
+2. Print the raw IR readings and set `WALL_THRESHOLD` between the wall and no-wall values.
+3. Adjust `TURN_90_MS` until a turn is 90 degrees, then `CELL_STEP_MS` until a step is one cell.
+
+## Limits of the reference sketch
+Turns are timed, so accuracy changes with battery voltage. Using the encoders and the IMU would be the next improvement.
+
+---
+
+**Aws Gharaibeh** · Mechatronics engineering student · [All my projects](https://github.com/awsalgharaibeh) · [LinkedIn](https://www.linkedin.com/in/aws-gharaibeh-ba1755332/) · [Email](mailto:awsalgharaibeh@gmail.com)
